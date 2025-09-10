@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/matinabedi/Desktop/2048/output/2048'
+relocations:     []
+...
